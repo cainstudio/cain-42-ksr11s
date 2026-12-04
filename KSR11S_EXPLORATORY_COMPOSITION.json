@@ -1,0 +1,44 @@
+{
+ "schema": "cain42.ksr11s.exploratory.composition.v1",
+ "sealed": false,
+ "exploratory": true,
+ "note": "Post-seal exploratory check only. Not OMEGA-sealed, not a public claim. Dev-selected composition-aware diagnosis vs the v1 diagnosis and the human library.",
+ "salts": [
+  "ksr11s-beta-2026-12-01",
+  "ksr11s-gamma-2026-12-01",
+  "ksr11s-delta-2026-12-01"
+ ],
+ "families": {
+  "PAR4": {
+   "human": 0.4776,
+   "diag_v1": 1.0,
+   "diag2_compose": 1.0
+  },
+  "XORAND": {
+   "human": 0.7797,
+   "diag_v1": 1.0,
+   "diag2_compose": 1.0
+  },
+  "XORMAJ": {
+   "human": 0.4564,
+   "diag_v1": 0.7194,
+   "diag2_compose": 0.7444
+  },
+  "DNF2": {
+   "human": 1.0,
+   "diag_v1": 1.0,
+   "diag2_compose": 1.0
+  },
+  "HELD_NEST": {
+   "human": 0.584,
+   "diag_v1": 0.8583,
+   "diag2_compose": 0.8273
+  },
+  "HELD_MUX": {
+   "human": 0.6855,
+   "diag_v1": 0.6523,
+   "diag2_compose": 0.638
+  }
+ },
+ "interpretation": "If composition-aware diagnosis removes the XORAND regression and holds on the parity families, the next step is a preregistered sealed replication (KSR-11T) on fresh salts."
+}

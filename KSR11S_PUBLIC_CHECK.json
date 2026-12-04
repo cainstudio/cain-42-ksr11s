@@ -1,0 +1,15 @@
+{
+ "checked_at": "2026-12-01T21:45:46Z",
+ "pages": {
+  "https://cainstudio.online/ksr11s.html": "200",
+  "https://mcpgate.online/ksr11s.html": "200",
+  "https://clawx.click/ksr11s.html": "200",
+  "https://vicentenoriega-cain-42.static.hf.space/ksr11s.html": "200"
+ },
+ "homepage_blocks_best_effort": {
+  "https://cainstudio.online/": 0,
+  "https://mcpgate.online/": 2,
+  "https://clawx.click/": 0
+ },
+ "note": "Homepages are rebuilt every minute by concurrent sessions; KSR-11S blocks are re-pinned by cron. Pages, snapshots, squares and bundles are stable."
+}

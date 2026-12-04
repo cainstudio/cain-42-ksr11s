@@ -1,0 +1,18 @@
+{
+ "schema": "cain42.ksr11s.provenance.v1",
+ "study": "KSR-11S",
+ "ksr8_seal_history": [
+  {
+   "seal": "OMEGA-000001595",
+   "verdict": "DENIED",
+   "reason": "IP guard flagged pre-existing historical homepage copies (G2), now reviewed and pinned"
+  },
+  {
+   "seal": "OMEGA-000001598",
+   "verdict": "ALLOWED",
+   "bundle": "ksr8-supreme-trinity-agi-rsi-2026-12-01",
+   "merkle": "e8d6d0896558b20a0048fddaa9a0704ba171442172cd3fddcdbe555505c6938d"
+  }
+ ],
+ "authoritative_ksr8": "OMEGA-000001598 (ALLOWED). 1596/1597 belong to concurrent publications and are not KSR-8."
+}
